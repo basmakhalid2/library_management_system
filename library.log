@@ -1,0 +1,5 @@
+2026-12-07 15:16:26,516 - INFO - Connected to library database
+2026-12-07 15:16:26,518 - INFO - Retrieved 8 books
+2026-12-07 15:16:28,080 - WARNING - Requested book was not found
+2026-12-07 15:16:29,850 - ERROR - Database query failed: no such table: MissingBooks
+2026-12-07 15:16:29,851 - INFO - Database connection closed
